@@ -20,9 +20,14 @@
 
 ## 📸 Development Screenshots
 
-| Intro | Title Screen | Level 1 Loading |
-| :---: | :---: |
-| ![Intro](docs/screenshots/intro.png) | ![Title Screen](docs/screenshots/title.png) | ![Level 1](docs/screenshots/level1.png) |
+Intro
+![Intro](docs/screenshots/laser.png)
+
+Title Screen
+![Title Screen](docs/screenshots/intro.png)
+
+Level 1
+![Level 1](docs/screenshots/level1.png)
 
 ---
 
