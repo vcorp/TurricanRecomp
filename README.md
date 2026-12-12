@@ -16,6 +16,7 @@
 - [x] First level loading screen
 - [x] In-game gameplay & collision logic (Current focus) (30%)
 - [x] Sound effects & TFMX music playback (60%)
+- [x] **In-game gameplay, power-up pickups & enemy AI (Current focus)**
 - [ ] Automated asset extractor & user-friendly launcher
 
 ## 📸 Development Screenshots
