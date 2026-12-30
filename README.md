@@ -39,19 +39,20 @@
 ![savestate](docs/screenshots/Comandi_SaveState.png)
 
 - Menù
-![savestate](docs/screenshots/Menu.png)
+![menu](docs/screenshots/Menu.png)
 
 ---
 
 ## 🇮🇹 Stato dei Lavori (Italiano)
 
-> ⚠️ **Lavori in corso:** Il progetto è attualmente in fase di sviluppo attivo e non è ancora disponibile una versione eseguibile pronta per il pubblico.
+> ⚠️ **Lavori in corso:** Il progetto è attualmente in fase di sviluppo attivo, è disponibile una versione alpha eseguibile pronta per il pubblico.
 
 **TurricanRecomp** è un progetto di ricompilazione statica per portare la versione originale Commodore Amiga 500 di **Turrican** (1990) nativamente su PC Windows senza emulatori.
 
 ### Avanzamento attuale
 * **Traguardo raggiunto:** Il codice ricompilato gestisce l'avvio, i menu e arriva fino al **caricamento del primo livello**.
-* **Prossimi passi:** Completare la logica di gioco in-level, integrare il comparto audio e automatizzare lo script Python che attualmente estrae manualmente le risorse dal pacchetto originale distribuito da Factor 5.
+* **Traguardo raggiunto:** Completare la logica di gioco in-level, integrare il comparto audio e automatizzare lo script Python che attualmente estrae manualmente le risorse dal pacchetto originale distribuito da Factor 5.
+* **Prossimi passi:** Modernizzare la grafica, rendere i nemici random e molto più IA focused contro il giocatore.
 
 ---
 
