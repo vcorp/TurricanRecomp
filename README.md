@@ -22,19 +22,19 @@
 
 ## 📸 Development Screenshots
 
-Intro
+- Intro
 ![Intro](docs/screenshots/laser.png)
 
-Title Screen
+- Title Screen
 ![Title Screen](docs/screenshots/intro.png)
 
-Level 1
+- Level 1
 ![Level 1](docs/screenshots/level1.png)
 
-16:9 Support
+- 16:9 Support
 ![169](docs/screenshots/169.png)
 
-Save State
+- Save State
 ![savestate](docs/screenshots/Comandi_SaveState.png)
 
 ---
