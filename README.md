@@ -14,8 +14,8 @@
 - [x] Title screen & Menu navigation
 - [x] Asset extraction pipeline (via Python script from official Factor 5 archive)
 - [x] First level loading screen
-- [ ] 16:9 Support (F11 to switch from 4:3 to 16:9 (40%)
-- [ ] In-game gameplay & collision logic (Current focus) (90%)
+- [x] 16:9 Support (F11 to switch from 4:3 to 16:9
+- [x] In-game gameplay & collision logic (Current focus) (95%)
 - [ ] Sound effects & TFMX music playback (80%)
 - [x] **In-game gameplay, power-up pickups & enemy AI (Current focus)**
 - [ ] Automated asset extractor & user-friendly launcher
@@ -33,6 +33,9 @@ Level 1
 
 16:9 Support
 ![169](docs/screenshots/169.png)
+
+Save State
+![savestate](docs/screenshots/Comandi_SaveState.png)
 
 ---
 
